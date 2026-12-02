@@ -1,35 +1,37 @@
 # Day 1 – How to store whole numbers | 정수 저장하기
 
-> 📅 2026-11-24
+> 2026-11-24
 > 🔗 [100 Days of SwiftUI – Day 1](https://www.hackingwithswift.com/100/swiftui/1)
 
-## 📌 Summary | 요약
+## Summary | 요약
 - Whole numbers in Swift are called **integers (`Int`)**.
-- Swift에서 정수(소수점 없는 수)는 **`Int`** 타입이다.
 - Use `_` to make big numbers readable, e.g. `100_000_000`.
-- 큰 숫자는 `_`로 끊어 써서 읽기 쉽게 만들 수 있다.
 - Arithmetic: `+` `-` `*` `/`, and shorthand: `+=` `-=` `*=` `/=`.
+- `isMultiple(of:)` checks if a number is a multiple of another. 
+- Swift에서 정수(소수점 없는 수)는 **`Int`** 타입이다.
+- 큰 숫자는 `_`로 끊어 써서 읽기 쉽게 만들 수 있다.
 - 사칙연산 `+` `-` `*` `/`와 복합 할당 연산자 `+=` `-=` `*=` `/=`를 쓴다.
-- `isMultiple(of:)` checks if a number is a multiple of another.
 - `isMultiple(of:)`로 배수인지 확인할 수 있다.
 
-## 📖 Key Concepts | 핵심 개념
+
+## Key Concepts | 핵심 개념
 
 ### 1. Creating integers | 정수 만들기
 ```swift
 let score = 10
 ```
 - Same as strings: `let`/`var` + name + value.
-  문자열과 똑같이 `let`/`var` + 이름 + 값으로 만든다.
 - "Integer" comes from Latin, meaning "whole".
-  "integer"는 "완전한, 전체의"라는 뜻의 라틴어에서 왔다.
 - Can hold very large numbers (up to quintillions) and negative numbers too.
-  아주 큰 수(수백경 단위)부터 음수까지 저장할 수 있다.
 
+- 문자열과 똑같이 `let`/`var` + 이름 + 값으로 만든다.
+- "integer"는 "완전한, 전체의"라는 뜻의 라틴어에서 왔다.
+- 아주 큰 수(수백경 단위)부터 음수까지 저장할 수 있다.
+  
 ### 2. Underscores in numbers | 숫자에 `_` 넣기
 ```swift
-let reallyBig = 100000000            // hard to read 😵
-let reallyBig = 100_000_000          // ✅ 100 million – easy to read
+let reallyBig = 100000000            // hard to read 
+let reallyBig = 100_000_000          // 100 million – easy to read
 let reallyBig = 1_00__00___00____00  // also valid, same value
 ```
 - Works like commas in "100,000,000" — Swift ignores the underscores.
