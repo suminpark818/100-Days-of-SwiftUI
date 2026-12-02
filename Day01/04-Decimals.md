@@ -93,26 +93,27 @@ var myDouble = 1.0   // Double
 var total = myInt + myDouble   // ❌ Error
 ```
 - Both hold "1", so why not allow adding them?
-  둘 다 1인데 왜 더할 수 없을까?
 - Because `myDouble` is a variable — it could later become `1.1` or `3.5`. Adding it to an `Int` could **lose the decimal part** (0.1, 0.5…).
-  `myDouble`은 변수라서 나중에 `1.1`이나 `3.5`가 될 수 있고, `Int`와 섞으면 **소수 부분이 사라질 위험**이 있다.
 - Swift can't guarantee it's safe → so it's not allowed. Annoying at first, but helpful!
-  안전하다고 보장할 수 없으니 아예 허용하지 않는다. 처음엔 귀찮아도 결국 도움이 된다!
 
+- 둘 다 1인데 왜 더할 수 없을까?
+- `myDouble`은 변수라서 나중에 `1.1`이나 `3.5`가 될 수 있고, `Int`와 섞으면 **소수 부분이 사라질 위험**이 있다.
+- 안전하다고 보장할 수 없으니 아예 허용하지 않는다. 처음엔 귀찮아도 결국 도움이 된다!
+  
 ### Why is Swift a type-safe language? | Swift는 왜 타입 안정성을 중시할까?
 ```swift
 var meaningOfLife = 42          // Swift infers: Int
 meaningOfLife = "Forty two"     // ❌ Error: can't assign String to Int
 ```
 - Swift figures out the type from the first value (**type inference**), and the variable keeps that type forever.
-  Swift는 처음 넣은 값을 보고 타입을 추론하고(**타입 추론**), 그 변수는 계속 그 타입을 유지한다.
 - As programs grow, it's impossible to remember every variable's type → **Swift does that work for us**.
-  프로그램이 커지면 모든 변수의 타입을 기억할 수 없다 → **그 일을 Swift가 대신 해준다**.
+- Swift는 처음 넣은 값을 보고 타입을 추론하고(**타입 추론**), 그 변수는 계속 그 타입을 유지한다.
+- 프로그램이 커지면 모든 변수의 타입을 기억할 수 없다 → **그 일을 Swift가 대신 해준다**.
 
-## 💡 What I Learned | 배운 점
+## What I Learned | 배운 점
 - 점이 있으면 `Double`, 없으면 `Int` — `3.0`도 `Double`이다.
 - `Int`와 `Double`을 섞으려면 `Int()`나 `Double()`로 직접 변환해야 한다.
 - 변수는 값은 바뀌어도 타입은 바뀌지 않는다 → 이게 Swift의 타입 안정성.
 
-## ❓ Questions / Notes | 궁금한 점 & 메모
+## Questions / Notes | 궁금한 점 & 메모
 - 
