@@ -40,6 +40,7 @@ name = "Keeley"
   값을 바꿀 때마다 이전 값은 버려진다.
 
 > 💡 `import Cocoa` in a macOS playground brings in Apple's framework code — don't delete it.
+> 
 > macOS 플레이그라운드의 `import Cocoa`는 애플이 제공하는 코드 모음을 불러오므로 지우지 말 것.
 
 ### 2. Constants – `let` | 상수
