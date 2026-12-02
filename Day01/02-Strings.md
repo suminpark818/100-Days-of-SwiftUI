@@ -109,8 +109,9 @@ Gang aft agley
 - The line breaks are **part of the text** → this string actually contains 3 lines.
   줄바꿈도 **문자열의 일부**로 저장된다 → 이 문자열은 실제로 3줄짜리 텍스트다.
 
-> 💡 **Tip**: Sometimes you'll want long text on a single line instead — e.g. error messages.
+> **Tip**: Sometimes you'll want long text on a single line instead — e.g. error messages.
 > If someone searches your code for an error message they saw, splitting it across lines can make the search fail.
+> >
 > 가끔은 긴 문자열이라도 한 줄로 두는 게 나을 때가 있다 — 특히 에러 메시지.
 > 다른 사람이 화면에서 본 에러 문구로 코드를 검색할 때, 여러 줄로 나뉘어 있으면 검색이 안 될 수 있다.
 
