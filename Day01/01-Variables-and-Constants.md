@@ -1,9 +1,9 @@
 # Day 1 – How to create variables and constants | 변수와 상수 만들기
 
-> 📅 2026-11-24
+> 2026-11-24
 > 🔗 [100 Days of SwiftUI – Day 1](https://www.hackingwithswift.com/100/swiftui/1)
 
-## 📌 Summary | 요약
+Summary | 요약
 - Swift stores data in two ways: **variables (`var`)** that can change, and **constants (`let`)** that can't.
 - Swift에서 데이터를 저장하는 방법은 두 가지: 값이 바뀔 수 있는 **변수(`var`)**, 바뀔 수 없는 **상수(`let`)**.
 - Use `print()` to check values while learning.
@@ -11,7 +11,7 @@
 - Use **camelCase** for names, and prefer `let` over `var` whenever possible.
 - 이름은 **camelCase**로 짓고, 가능하면 `var`보다 `let`을 쓴다.
 
-## 📖 Key Concepts | 핵심 개념
+## Key Concepts | 핵심 개념
 
 ### 1. Variables – `var` | 변수
 ```swift
@@ -116,7 +116,7 @@ favoriteShow = "Doctor Who"                   // modify existing value
 - One typo could change a variable by accident — with `let`, Swift protects you.
   변수는 실수 한 번으로 값이 바뀔 수 있지만, `let`을 쓰면 Swift가 막아준다.
 
-## 💡 What I Learned | 배운 점
+## What I Learned | 배운 점
 - `var` = changeable, `let` = fixed. Default to `let`, switch to `var` only when needed.
 - 기본은 `let`, 값이 바뀌어야 할 때만 `var`.
 
