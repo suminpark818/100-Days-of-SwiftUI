@@ -1,17 +1,17 @@
 # Day 2 – How to join strings together | 문자열 합치기
 
-> 📅 2026-12-02
+> 2026-12-02
 > 🔗 [100 Days of SwiftUI – Day 2](https://www.hackingwithswift.com/100/swiftui/2)
 
-## 📌 Summary | 요약
+## Summary | 요약
 - Two ways to combine strings: **`+`** and **string interpolation `\()`**.
-- 문자열을 합치는 방법은 두 가지: **`+`** 연산자와 **문자열 보간 `\()`**.
 - `+` is simple but wasteful when joining many strings, and can't join `Int` with `String`.
+  - String interpolation is faster, easier to read, and works with any type.
+- 문자열을 합치는 방법은 두 가지: **`+`** 연산자와 문자열 보간 `\()`.
 - `+`는 간단하지만 여러 개를 합치면 비효율적이고, `Int`와 `String`은 합칠 수 없다.
-- String interpolation is faster, easier to read, and works with any type.
 - 문자열 보간은 더 빠르고 읽기 쉬우며, 어떤 타입이든 넣을 수 있다.
 
-## 📖 Key Concepts | 핵심 개념
+## Key Concepts | 핵심 개념
 
 ### 1. Joining with `+` | `+`로 합치기
 ```swift
@@ -25,11 +25,11 @@ let lyric = people + " gonna " + action
 print(lyric)   // Haters gonna hate
 ```
 - You can use `+` as many times as you need. `+=` also works for strings.
-  `+`는 여러 번 쓸 수 있고, `+=`로 문자열을 이어 붙일 수도 있다.
+- `+`는 여러 번 쓸 수 있고, `+=`로 문자열을 이어 붙일 수도 있다.
 
 ### 2. Operator overloading | 연산자 오버로딩
 - The same operator means different things depending on the type.
-  같은 연산자라도 타입에 따라 다른 동작을 한다.
+- 같은 연산자라도 타입에 따라 다른 동작을 한다.
 
 | Type | `+` does… | 의미 |
 |---|---|---|
@@ -61,9 +61,9 @@ print(message)   // Hello, my name is Taylor and I'm 26 years old.
 ```swift
 let number = 11
 
-let missionMessage = "Apollo " + number + " landed on the moon."           // ❌ Error: String + Int
-let missionMessage = "Apollo " + String(number) + " landed on the moon."   // ✅ works, but long
-let missionMessage = "Apollo \(number) landed on the moon."                // ✅ best!
+let missionMessage = "Apollo " + number + " landed on the moon."           // Error: String + Int
+let missionMessage = "Apollo " + String(number) + " landed on the moon."   // works, but long
+let missionMessage = "Apollo \(number) landed on the moon."                // best!
 ```
 - `+` only joins the same types (String + String, Int + Int…).
   `+`는 같은 타입끼리만 쓸 수 있다.
@@ -85,14 +85,14 @@ print("5 x 5 is \(5 * 5)")   // 5 x 5 is 25
 | Readability | Gets messy | Clean |
 | 가독성 | 복잡해짐 | 깔끔함 |
 
-## 🔍 Deep Dive | 보충 설명
+## Deep Dive | 보충 설명
 
 ### Why does Swift have string interpolation? | 문자열 보간은 왜 필요할까?
 - Apps show information to users through strings — printed messages, button text, and more.
-  앱은 출력 메시지, 버튼 텍스트 등 대부분의 정보를 문자열로 사용자에게 보여준다.
 - We want **dynamic** strings with relevant data, not just static text.
-  고정된 문자열이 아니라 **상황에 맞는 데이터가 들어간 문자열**이 필요하다.
 - Interpolation injects custom data into a string **at runtime**.
+- 앱은 출력 메시지, 버튼 텍스트 등 대부분의 정보를 문자열로 사용자에게 보여준다.
+- 고정된 문자열이 아니라 **상황에 맞는 데이터가 들어간 문자열**이 필요하다.
   문자열 보간은 **실행 중에** 문자열의 일부를 원하는 데이터로 바꿔 넣는다.
 
 ```swift
@@ -105,10 +105,10 @@ var message = "Welcome to \(city)!"   // Welcome to Cardiff!
 - Any type can go inside `\()` — and Swift's basic types (`String`, `Int`, `Bool`…) give great results.
   `\()` 안에는 어떤 타입이든 넣을 수 있고, 특히 기본 타입(`String`, `Int`, `Bool` 등)은 결과가 깔끔하다.
 
-> 📎 More advanced: [Super-powered string interpolation in Swift 5.0](https://www.hackingwithswift.com/articles/178/super-powered-string-interpolation-in-swift-5-0)
+>  More advanced: [Super-powered string interpolation in Swift 5.0](https://www.hackingwithswift.com/articles/178/super-powered-string-interpolation-in-swift-5-0)
 > 문자열 보간의 고급 활용법이 궁금하면 위 글을 참고.
 
-## 💡 What I Learned | 배운 점
+##  What I Learned | 배운 점
 - Prefer string interpolation `\()` over `+` for building strings.
 - 문자열을 만들 땐 `+`보다 `\()`를 쓰자. 빠르고, 읽기 쉽고, 숫자도 바로 넣을 수 있다.
 
