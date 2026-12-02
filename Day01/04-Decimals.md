@@ -32,9 +32,9 @@ print(number)   // 0.30000000000000004
   
 ### 2. `Double`
 - Short for **"double-precision floating-point number"**.
-  **"배정밀도 부동소수점 수"**의 줄임말.
 - Uses twice the storage of older types → can store massive numbers.
-  예전 방식보다 2배의 저장 공간을 써서 아주 큰 수도 저장할 수 있다.
+- "배정밀도 부동소수점 수"의 줄임말.
+- 예전 방식보다 2배의 저장 공간을 써서 아주 큰 수도 저장할 수 있다.
 
 ### 3. `Int` or `Double`? – decided by the dot | 점(.)이 있으면 Double
 ```swift
