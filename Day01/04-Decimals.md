@@ -1,27 +1,28 @@
 # Day 1 – How to store decimal numbers | 소수 저장하기
 
-> 📅 2026-11-24
+> 2026-11-24
 > 🔗 [100 Days of SwiftUI – Day 1](https://www.hackingwithswift.com/100/swiftui/1)
 
 ## 📌 Summary | 요약
 - Decimal numbers are **floating-point numbers**, and Swift uses **`Double`** by default.
-- 소수는 **부동소수점 수**이며, Swift는 기본적으로 **`Double`** 타입으로 만든다.
 - Floating-point math isn't perfectly accurate: `0.1 + 0.2` ≠ `0.3`.
-- 부동소수점 계산은 완벽히 정확하지 않다: `0.1 + 0.2`는 정확히 `0.3`이 아니다.
 - **Type safety**: you can't mix `Int` and `Double` without converting explicitly.
-- **타입 안정성**: `Int`와 `Double`은 명시적으로 변환하지 않으면 섞어 쓸 수 없다.
 - Once a variable has a type, it **always keeps that type**.
-- 변수의 타입은 한 번 정해지면 **절대 바뀌지 않는다**.
 
-## 📖 Key Concepts | 핵심 개념
+- 소수는 **부동소수점 수**이며, Swift는 기본적으로 **`Double`** 타입으로 만든다.
+- 부동소수점 계산은 완벽히 정확하지 않다: `0.1 + 0.2`는 정확히 `0.3`이 아니다.
+- **타입 안정성**: `Int`와 `Double`은 명시적으로 변환하지 않으면 섞어 쓸 수 없다.
+- 변수의 타입은 한 번 정해지면 **절대 바뀌지 않는다**.
+- 
+## Key Concepts | 핵심 개념
 
 ### 1. Floating-point numbers | 부동소수점 수
 - The computer stores huge numbers (123,456,789) and tiny numbers (0.0000000001) in the same space by **moving ("floating") the decimal point**.
-  컴퓨터는 아주 큰 수와 아주 작은 수를 같은 크기의 공간에 저장하기 위해 **소수점 위치를 옮겨가며(floating)** 저장한다.
+- 컴퓨터는 아주 큰 수와 아주 작은 수를 같은 크기의 공간에 저장하기 위해 **소수점 위치를 옮겨가며(floating)** 저장한다.
 
 ```swift
 let number = 0.1 + 0.2
-print(number)   // 0.30000000000000004 😱
+print(number)   // 0.30000000000000004 
 ```
 
 - **Why?** Computers use binary, and some numbers (like 1/3) can't be stored exactly → stored as very close approximations.
@@ -49,10 +50,10 @@ let int1 = 3           // Int
 ```swift
 let a = 1
 let b = 2.0
-let c = a + b            // ❌ Error: can't add Int and Double
+let c = a + b            // Error: can't add Int and Double
 
-let c = a + Int(b)       // ✅ treat b as Int    → 3 (Int)
-let c = Double(a) + b    // ✅ treat a as Double → 3.0 (Double)
+let c = a + Int(b)       // treat b as Int    → 3 (Int)
+let c = Double(a) + b    // treat a as Double → 3.0 (Double)
 ```
 - Integers are 100% accurate, decimals are not → Swift won't mix them by accident.
   정수는 100% 정확하지만 소수는 아니기 때문에, Swift는 실수로 섞는 걸 막는다.
@@ -62,9 +63,9 @@ let c = Double(a) + b    // ✅ treat a as Double → 3.0 (Double)
 ### 5. A variable's type never changes | 변수의 타입은 고정
 ```swift
 var name = "Nicolas Cage"
-name = "John Travolta"   // ✅ String → String
+name = "John Travolta"   // String → String
 
-name = 57                // ❌ Error: can't put an Int into a String variable
+name = 57                // Error: can't put an Int into a String variable
 ```
 - The **value** of a `var` can change, but its **type** can't.
   `var`의 **값**은 바꿀 수 있지만 **타입**은 바꿀 수 없다.
@@ -83,7 +84,7 @@ rating *= 2      // 10.0
 - Swift lets you use `Double` wherever `CGFloat` is expected → you can mostly ignore it.
   `CGFloat` 자리에 `Double`을 그대로 쓸 수 있으니 크게 신경 쓰지 않아도 된다.
 
-## 🔍 Deep Dive | 보충 설명
+## Deep Dive | 보충 설명
 
 ### Why does Swift have so many numeric types? | 숫자 타입은 왜 여러 개일까?
 ```swift
