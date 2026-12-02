@@ -78,9 +78,10 @@ let dogBreed = "Samoyed"
 let meaningOfLife = "How many roads must a man walk down?"
 ```
 - First word lowercase, each following word starts with a capital letter.
-  첫 단어는 소문자, 이후 단어의 첫 글자는 대문자.
 - Names are case-sensitive: `playerName` ≠ `playername`.
-  대소문자를 구분하므로 `playerName`과 `playername`은 다른 이름이다.
+  
+- 첫 단어는 소문자, 이후 단어의 첫 글자는 대문자.
+- 대소문자를 구분하므로 `playerName`과 `playername`은 다른 이름이다.
 
 ### 5. Prefer `let` over `var` | 가능하면 상수를 쓰자
 - Swift can optimize code better.
@@ -92,11 +93,11 @@ let meaningOfLife = "How many roads must a man walk down?"
 
 ### Why does Swift have variables? | 변수는 왜 필요할까?
 - Every app takes data → transforms it → shows it to the user.
-  모든 앱은 데이터를 받아서 → 가공하고 → 사용자에게 보여준다.
 - Variables hold that data in memory (user input, downloaded data, etc.).
-  변수는 그 데이터(사용자 입력, 다운로드한 데이터 등)를 메모리에 잠시 보관한다.
 - Read `var` as **"create a new variable"**.
-  `var`는 **"새 변수를 만든다"**라고 읽으면 이해하기 쉽다.
+- 모든 앱은 데이터를 받아서 → 가공하고 → 사용자에게 보여준다.
+- 변수는 그 데이터(사용자 입력, 다운로드한 데이터 등)를 메모리에 잠시 보관한다.
+- `var`는 **"새 변수를 만든다"**라고 읽으면 이해하기 쉽다.
 
 ```swift
 var favoriteShow = "Orange is the New Black"  // create a new variable
@@ -111,14 +112,14 @@ favoriteShow = "Doctor Who"                   // modify existing value
 
 ### Why constants as well as variables? | 상수는 왜 따로 있을까?
 - Constants are identical to variables, except their value **can't change** once set.
-  상수는 변수와 똑같지만, 한 번 정한 값을 **바꿀 수 없다**는 점만 다르다.
 - If you create a `var` and never change it, Swift (Xcode) will suggest using `let`.
-  `var`로 만들고 값을 한 번도 안 바꾸면 Xcode가 `let`으로 바꾸라고 경고해 준다.
 - A constant is like a **contract with Swift**: "this value matters, never let me change it."
-  상수는 Swift와의 **약속**과 같다: "이 값은 중요하니 절대 바꾸지 못하게 해줘."
 - One typo could change a variable by accident — with `let`, Swift protects you.
-  변수는 실수 한 번으로 값이 바뀔 수 있지만, `let`을 쓰면 Swift가 막아준다.
-
+- 상수는 변수와 똑같지만, 한 번 정한 값을 **바꿀 수 없다**는 점만 다르다.
+- `var`로 만들고 값을 한 번도 안 바꾸면 Xcode가 `let`으로 바꾸라고 경고해 준다.
+- 상수는 Swift와의 **약속**과 같다: "이 값은 중요하니 절대 바꾸지 못하게 해줘."
+- 변수는 실수 한 번으로 값이 바뀔 수 있지만, `let`을 쓰면 Swift가 막아준다.
+  
 ## What I Learned | 배운 점
 - `var` = changeable, `let` = fixed. Default to `let`, switch to `var` only when needed.
 - 기본은 `let`, 값이 바뀌어야 할 때만 `var`.
