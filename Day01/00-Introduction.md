@@ -1,9 +1,9 @@
 # Day 1 – Introduction | 들어가며
 
-> 📅 2026-11-24
+> 2026-11-24
 > 🔗 [100 Days of SwiftUI – Day 1](https://www.hackingwithswift.com/100/swiftui/1)
 
-## 📌 Summary | 요약
+## Summary | 요약
 - Swift is a modern, safe, and clear language launched by Apple in 2014.
 - Swift는 2014년 애플이 발표한 현대적이고 안전하며 읽기 쉬운 언어다.
 - SwiftUI is Apple's framework for building UI with Swift.
@@ -11,7 +11,7 @@
 - This course focuses on practical, frequently used features rather than theory.
 - 이 강의는 이론보다 실제로 자주 쓰는 기능 위주로 실습 중심으로 진행된다.
 
-## 📖 Key Concepts | 핵심 개념
+## Key Concepts | 핵심 개념
 
 ### 1. Why Swift? | 왜 Swift인가?
 - **Practical reason | 현실적인 이유**: You can build and sell apps on the App Store.
@@ -44,10 +44,10 @@
 - Many chapters start with "How to…" → hands-on, practical focus.
   "How to…"로 시작하는 챕터가 많다 → 직접 해보는 실습 중심.
 
-> ✏️ *Programming is an art: don't spend all your time sharpening your pencil when you should be drawing.*
+> *Programming is an art: don't spend all your time sharpening your pencil when you should be drawing.*
 > 프로그래밍은 예술이다. 그림을 그려야 할 때 연필만 깎고 있지 말자.
 
-## 🛠️ Setup | 실습 환경
+## Setup | 실습 환경
 - **Xcode 15.0 or later** (free on the Mac App Store)
   Xcode 15.0 이상 설치 (Mac App Store 무료)
 - Create a Playground | 플레이그라운드 만들기:
@@ -57,12 +57,12 @@
   4. Save it somewhere easy to find | 찾기 쉬운 곳에 저장
 - Playground = a sandbox to run Swift code and see results side by side.
   플레이그라운드는 코드와 실행 결과를 나란히 보며 바로 테스트할 수 있는 연습 공간이다.
-- 💡 Tip: The first run may take a few seconds; later runs are fast.
+- Tip: The first run may take a few seconds; later runs are fast.
   첫 실행은 몇 초 걸릴 수 있지만 이후에는 빠르다.
 
-## 💡 What I Learned | 배운 점
+## What I Learned | 배운 점
 - Swift = language, SwiftUI = UI framework built for Swift.
 - 이론보다 직접 코드를 입력하고 실행하며 실험해 보는 것이 가장 좋은 학습법이다.
 
-## ❓ Questions / Notes | 궁금한 점 & 메모
+## Questions / Notes | 궁금한 점 & 메모
 - 
