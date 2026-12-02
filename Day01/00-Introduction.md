@@ -5,11 +5,11 @@
 
 ## Summary | 요약
 - Swift is a modern, safe, and clear language launched by Apple in 2014.
-- Swift는 2014년 애플이 발표한 현대적이고 안전하며 읽기 쉬운 언어다.
+  Swift는 2014년 애플이 발표한 현대적이고 안전하며 읽기 쉬운 언어다.
 - SwiftUI is Apple's framework for building UI with Swift.
-- SwiftUI는 Swift로 화면(UI)을 만드는 애플의 프레임워크다.
+  SwiftUI는 Swift로 화면(UI)을 만드는 애플의 프레임워크다.
 - This course focuses on practical, frequently used features rather than theory.
-- 이 강의는 이론보다 실제로 자주 쓰는 기능 위주로 실습 중심으로 진행된다.
+  이 강의는 이론보다 실제로 자주 쓰는 기능 위주로 실습 중심으로 진행된다.
 
 ## Key Concepts | 핵심 개념
 
