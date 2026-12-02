@@ -68,6 +68,7 @@ print("\(name) is \(age) years old.")   // Taylor is 27 years old.
 ```
 
 >  It's a lot — and that's okay! You'll use all of this again and again until it becomes natural.
+
 > 양이 많지만 괜찮다! 앱을 만들면서 계속 쓰다 보면 자연스럽게 익숙해진다.
 
 ## 💡 What I Learned | 배운 점
