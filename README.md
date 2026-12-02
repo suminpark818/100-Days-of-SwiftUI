@@ -16,7 +16,7 @@ DayXX/
 ```
 
 ## Progress | 진행 상황
-**1 / 100 days** 
+**2 / 100 days** 
 
 | Day | Topic | 주제 | Date |
 |---|---|---|---|
