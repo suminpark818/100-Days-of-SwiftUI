@@ -3,7 +3,7 @@
 > 2026-11-24
 > 🔗 [100 Days of SwiftUI – Day 1](https://www.hackingwithswift.com/100/swiftui/1)
 
-## 📌 Summary | 요약
+## Summary | 요약
 - Decimal numbers are **floating-point numbers**, and Swift uses **`Double`** by default.
 - Floating-point math isn't perfectly accurate: `0.1 + 0.2` ≠ `0.3`.
 - **Type safety**: you can't mix `Int` and `Double` without converting explicitly.
@@ -13,7 +13,7 @@
 - 부동소수점 계산은 완벽히 정확하지 않다: `0.1 + 0.2`는 정확히 `0.3`이 아니다.
 - **타입 안정성**: `Int`와 `Double`은 명시적으로 변환하지 않으면 섞어 쓸 수 없다.
 - 변수의 타입은 한 번 정해지면 **절대 바뀌지 않는다**.
-- 
+  
 ## Key Concepts | 핵심 개념
 
 ### 1. Floating-point numbers | 부동소수점 수
@@ -26,10 +26,10 @@ print(number)   // 0.30000000000000004
 ```
 
 - **Why?** Computers use binary, and some numbers (like 1/3) can't be stored exactly → stored as very close approximations.
-  **이유**: 컴퓨터는 2진수를 쓰는데, 1/3 같은 수는 2진수로 정확히 표현할 수 없어서 아주 가까운 근삿값으로 저장한다.
 - Very efficient, and the error is usually too small to matter.
-  매우 효율적이고, 오차도 대부분 무시할 만큼 작다.
-
+- **이유**: 컴퓨터는 2진수를 쓰는데, 1/3 같은 수는 2진수로 정확히 표현할 수 없어서 아주 가까운 근삿값으로 저장한다.
+- 매우 효율적이고, 오차도 대부분 무시할 만큼 작다.
+  
 ### 2. `Double`
 - Short for **"double-precision floating-point number"**.
   **"배정밀도 부동소수점 수"**의 줄임말.
