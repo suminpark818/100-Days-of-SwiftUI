@@ -1,10 +1,10 @@
 # Day 2 – Booleans, String Interpolation, and Checkpoint 1
 ### 불리언, 문자열 보간, 체크포인트 1
 
-> 📅 2026-12-02
+> 2026-12-02
 > 🔗 [100 Days of SwiftUI – Day 2](https://www.hackingwithswift.com/100/swiftui/2)
 
-## 📚 Contents | 목차
+## Contents | 목차
 | # | Topic | 주제 |
 |---|---|---|
 | 01 | [Booleans](./01-Booleans.md) | 불리언(`Bool`), `!`, `toggle()` |
@@ -12,7 +12,7 @@
 | 03 | [Summary: Simple data](./03-Summary.md) | Day 1~2 기본 데이터 총정리 |
 | 04 | [Checkpoint 1](./04-Checkpoint-1.md) | 섭씨 → 화씨 변환 실습 |
 
-## ✅ Key Takeaways | 오늘의 핵심
+## Key Takeaways | 오늘의 핵심
 - `Bool` stores `true` / `false` → flip with `!` or `toggle()`
   `Bool`은 `true` / `false`만 저장 → `!` 또는 `toggle()`로 뒤집기
 - `+` joins strings, but string interpolation `\()` is faster, cleaner, and works with any type
