@@ -21,3 +21,4 @@ DayXX/
 | Day | Topic | 주제 | Date |
 |---|---|---|---|
 | [Day 1](./Day01/README.md) | Variables, Constants, Strings, and Numbers | 변수, 상수, 문자열, 숫자 | 2026-11-24 |
+| [Day 2](./Day02/README.md) | Booleans, String Interpolation, and Checkpoint 1 | 불리언, 문자열 보간, 체크포인트 1 | 2026-12-02 |
