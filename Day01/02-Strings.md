@@ -1,17 +1,17 @@
 # Day 1 – How to create strings | 문자열 만들기
 
-> 📅 2026-11-24
+> 2026-11-24
 > 🔗 [100 Days of SwiftUI – Day 1](https://www.hackingwithswift.com/100/swiftui/1)
 
-## 📌 Summary | 요약
+## Summary | 요약
 - A **string** is text assigned to a constant or variable, written in double quotes.
-- **문자열(String)**은 큰따옴표로 감싼 텍스트를 상수나 변수에 저장한 것이다.
 - Use `\"` for quotes inside a string, and `"""` for multi-line strings.
-- 문자열 안의 따옴표는 `\"`, 여러 줄 문자열은 `"""`를 쓴다.
 - Useful tools: `.count`, `uppercased()`, `hasPrefix()`, `hasSuffix()`.
+- 문자열(String)은 큰따옴표로 감싼 텍스트를 상수나 변수에 저장한 것이다.
+- 문자열 안의 따옴표는 `\"`, 여러 줄 문자열은 `"""`를 쓴다.
 - 유용한 기능: `.count`, `uppercased()`, `hasPrefix()`, `hasSuffix()`.
 
-## 📖 Key Concepts | 핵심 개념
+## Key Concepts | 핵심 개념
 
 ### 1. Creating strings | 문자열 만들기
 ```swift
@@ -83,7 +83,7 @@ print(filename.hasSuffix(".JPG"))    // false – case-sensitive!
 > ⚠️ Strings are **case-sensitive**: `".jpg"` ≠ `".JPG"`
 > 문자열은 **대소문자를 구분**한다.
 
-## 🔍 Deep Dive | 보충 설명
+## Deep Dive | 보충 설명
 
 ### Why does Swift need multi-line strings? | 여러 줄 문자열은 왜 필요할까?
 - Standard strings must **never contain line breaks**.
