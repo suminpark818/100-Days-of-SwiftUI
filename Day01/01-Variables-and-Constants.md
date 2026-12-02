@@ -8,6 +8,7 @@ Summary | 요약
 - Use `print()` to check values while learning.
 - Use **camelCase** for names, and prefer `let` over `var` whenever possible.
 
+
 - Swift에서 데이터를 저장하는 방법은 두 가지: 값이 바뀔 수 있는 **변수(`var`)**, 바뀔 수 없는 **상수(`let`)**.
 - 학습 중에는 `print()`로 값을 확인할 수 있다.
 - 이름은 **camelCase**로 짓고, 가능하면 `var`보다 `let`을 쓴다.
@@ -26,7 +27,9 @@ var greeting = "Hello, playground"
 | `"Hello, playground"` | String in double quotes | 큰따옴표로 감싼 문자열 |
 
 - No semicolon needed at the end of a line. (Only needed to put two statements on one line.)
-  줄 끝에 세미콜론이 필요 없다. (한 줄에 코드 두 개를 쓸 때만 사용)
+
+
+ 줄 끝에 세미콜론이 필요 없다. (한 줄에 코드 두 개를 쓸 때만 사용)
 
 **Changing a variable | 변수 값 변경**
 ```swift
