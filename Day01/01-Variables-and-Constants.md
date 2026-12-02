@@ -97,7 +97,7 @@ let meaningOfLife = "How many roads must a man walk down?"
 - Read `var` as **"create a new variable"**.
 - 모든 앱은 데이터를 받아서 → 가공하고 → 사용자에게 보여준다.
 - 변수는 그 데이터(사용자 입력, 다운로드한 데이터 등)를 메모리에 잠시 보관한다.
-- `var`는 **"새 변수를 만든다"**라고 읽으면 이해하기 쉽다.
+- `var`는 "새 변수를 만든다"라고 읽으면 이해하기 쉽다.
 
 ```swift
 var favoriteShow = "Orange is the New Black"  // create a new variable
