@@ -39,14 +39,14 @@ name = "Keeley"
 - The old value is discarded each time.
   값을 바꿀 때마다 이전 값은 버려진다.
 
-> 💡 `import Cocoa` in a macOS playground brings in Apple's framework code — don't delete it.
+> `import Cocoa` in a macOS playground brings in Apple's framework code — don't delete it.
 > 
 > macOS 플레이그라운드의 `import Cocoa`는 애플이 제공하는 코드 모음을 불러오므로 지우지 말 것.
 
 ### 2. Constants – `let` | 상수
 ```swift
 let character = "Daphne"
-character = "Eloise"   // ❌ Error: cannot assign to value: 'character' is a 'let' constant
+character = "Eloise"   // Error: cannot assign to value: 'character' is a 'let' constant
 ```
 - A constant can't be changed after it's set — Swift shows an error if you try.
   상수는 한 번 정하면 바꿀 수 없고, 바꾸려 하면 Swift가 에러를 낸다.
@@ -67,7 +67,8 @@ print(playerName)   // Sam
 - Useful for checking values while learning/debugging; users don't see it in real apps.
   학습·디버깅할 때 값 확인용. 실제 앱 사용자에게는 보이지 않는다.
 
-> 💡 Click the blue ▶︎ icon on the left in a playground to run code up to that line.
+> Click the blue ▶︎ icon on the left in a playground to run code up to that line.
+> 
 > 플레이그라운드 왼쪽의 파란 ▶︎ 버튼을 누르면 해당 줄까지 코드가 실행된다.
 
 ### 4. Naming – camelCase | 이름 짓기 규칙
@@ -87,7 +88,7 @@ let meaningOfLife = "How many roads must a man walk down?"
 - Prevents changing a value by accident.
   실수로 값을 바꾸는 것을 막아준다.
 
-## 🔍 Deep Dive | 보충 설명
+## Deep Dive | 보충 설명
 
 ### Why does Swift have variables? | 변수는 왜 필요할까?
 - Every app takes data → transforms it → shows it to the user.
