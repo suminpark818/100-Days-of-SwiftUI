@@ -5,10 +5,11 @@
 
 Summary | 요약
 - Swift stores data in two ways: **variables (`var`)** that can change, and **constants (`let`)** that can't.
-- Swift에서 데이터를 저장하는 방법은 두 가지: 값이 바뀔 수 있는 **변수(`var`)**, 바뀔 수 없는 **상수(`let`)**.
 - Use `print()` to check values while learning.
-- 학습 중에는 `print()`로 값을 확인할 수 있다.
 - Use **camelCase** for names, and prefer `let` over `var` whenever possible.
+
+- Swift에서 데이터를 저장하는 방법은 두 가지: 값이 바뀔 수 있는 **변수(`var`)**, 바뀔 수 없는 **상수(`let`)**.
+- 학습 중에는 `print()`로 값을 확인할 수 있다.
 - 이름은 **camelCase**로 짓고, 가능하면 `var`보다 `let`을 쓴다.
 
 ## Key Concepts | 핵심 개념
